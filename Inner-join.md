@@ -1,0 +1,1 @@
+select olimpiada.ouro, olimpiada.prata, olimpiada.bronze, pais.nome from olimpiada join pais on pais.id = olimpiada.pais_id;
